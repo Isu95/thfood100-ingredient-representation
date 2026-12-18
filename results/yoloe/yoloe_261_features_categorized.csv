@@ -1,0 +1,262 @@
+class_id,feature_name,train_activation_rate,test_images_detected,category,in_visible_list,in_any_list
+1342,plate,0.8037227345424848,10729,"food context (tableware, cookware, dining)",False,False
+537,bowl,0.4851124646952734,6498,"food context (tableware, cookware, dining)",False,False
+3670,shrimp,0.3190526423248375,4453,ingredient,False,False
+1417,drop,0.2811106952053629,3669,non-food,False,False
+1166,crabmeat,0.2782182597747303,3803,ingredient,False,False
+3821,spoon,0.23983394017762957,2973,"food context (tableware, cookware, dining)",False,False
+2314,king crab,0.2291829720624766,3081,ingredient,False,False
+3518,sauce,0.20226630823153094,2788,ingredient,False,False
+4111,tempura,0.1670806819341886,2120,prepared food/drink,False,False
+1225,cup,0.15762071664341376,2047,"food context (tableware, cookware, dining)",False,False
+2971,pea,0.15741654473066322,2093,ingredient,False,False
+4182,tomato,0.14618708952938375,2129,ingredient,True,True
+887,chinese cabbage,0.1453363732262565,2152,ingredient,False,False
+3817,spinach,0.1446898288358798,1906,ingredient,False,False
+584,broccoli,0.14390716983700275,1998,ingredient,False,False
+3485,salad,0.13944941640861605,2077,prepared food/drink,False,False
+3004,pepper,0.13679518154285908,1864,ingredient,False,True
+1023,slaw,0.13614863715248238,1944,prepared food/drink,False,False
+252,banana bread,0.1332562017218498,1647,prepared food/drink,False,False
+272,baozi,0.13131656855071971,1749,prepared food/drink,False,False
+1320,dill,0.12549766903732942,1658,ingredient,False,False
+1762,fork,0.12546364038520436,1663,"food context (tableware, cookware, dining)",False,False
+2851,onion,0.12502126790757817,1778,ingredient,True,True
+760,carrot,0.1246469527342022,1655,ingredient,True,True
+3961,stuffing,0.12035934256644094,1648,prepared food/drink,False,False
+3059,pine nut,0.11875999591656175,1574,ingredient,False,False
+1153,courgette,0.11403001327117433,1535,ingredient,False,False
+1219,cucumber,0.1131792969680471,1604,ingredient,True,True
+3530,scallop,0.1064756524994045,1506,ingredient,False,False
+1325,dinning table,0.10463810528464967,1401,"food context (tableware, cookware, dining)",False,False
+2296,kale,0.10365127437302209,1619,ingredient,False,False
+156,asparagus,0.09926157824888557,1327,ingredient,False,False
+3847,stab,0.09892129172763467,1311,non-food,False,False
+2050,hazelnut,0.09810460407663252,1406,ingredient,False,False
+3783,soup,0.09344267873549529,1215,prepared food/drink,False,False
+2332,knife,0.09204750399836663,1196,"food context (tableware, cookware, dining)",False,False
+3357,relish,0.08762377922210501,1262,ingredient,False,False
+2751,mushroom,0.08183890836083983,1160,ingredient,True,True
+4330,vanilla,0.0777894987579542,1017,ingredient,False,False
+2976,peanut,0.07224282846156464,1009,ingredient,True,True
+1709,fluid,0.07139211215843741,924,non-food,False,False
+2816,nut,0.06897607785755606,1052,ingredient,False,False
+4550,worm,0.06877190594480552,909,non-food,False,False
+883,chili dog,0.06771701772892776,806,prepared food/drink,False,False
+562,bread,0.06513084016742098,930,prepared food/drink,False,False
+2163,person,0.0647224963419199,772,non-food,False,False
+3794,spaghetti,0.06455235308129445,863,ingredient,False,False
+1042,comfort food,0.06281689182291489,847,prepared food/drink,False,False
+796,cauliflower,0.06278286317078981,868,ingredient,False,False
+3386,rice,0.06077517269540954,745,ingredient,True,True
+2435,lettuce,0.05972028447953177,960,ingredient,True,True
+2419,lemon,0.059379997958280875,825,ingredient,False,False
+1251,daikon,0.05621533331064756,736,ingredient,False,False
+1177,lobster,0.05594310409364685,735,ingredient,False,False
+3190,potato,0.055772960833021405,720,ingredient,False,False
+1213,crumb,0.05570490352877123,701,ingredient,False,False
+2823,oatmeal,0.05529655970327015,678,prepared food/drink,False,False
+798,caviar,0.05458195800864328,689,ingredient,False,False
+3891,stew,0.05294858270663899,725,prepared food/drink,False,False
+3586,seaweed,0.05277843944601354,739,ingredient,False,False
+3844,squid,0.05264232483751319,672,ingredient,True,True
+4394,walnut,0.052165923707761935,719,ingredient,False,False
+3513,sashimi,0.0510089495355089,670,prepared food/drink,False,False
+807,celery,0.050702691666383096,687,ingredient,True,True
+1786,fried chicken,0.0500561472760064,645,prepared food/drink,True,True
+3071,pistachio,0.047674141627250144,646,ingredient,False,False
+3521,sausage,0.04580256576037023,566,prepared food/drink,False,False
+1469,egg roll,0.04539422193486916,573,prepared food/drink,False,False
+4288,turnip,0.045292135978493894,615,ingredient,False,False
+1787,fried egg,0.044747677544492465,597,ingredient,True,True
+306,basil,0.044067104501990674,594,ingredient,False,False
+906,chopstick,0.044067104501990674,595,"food context (tableware, cookware, dining)",False,False
+1719,foie gra,0.0433525028073638,529,prepared food/drink,False,False
+2659,mix,0.0408003538979821,488,non-food,False,False
+4461,western food,0.03906489263960255,590,prepared food/drink,False,False
+4014,sushi,0.03848640555347603,495,prepared food/drink,False,False
+3305,rapeseed,0.03777180385884915,498,ingredient,False,False
+3785,soupspoon,0.037499574641848436,473,"food context (tableware, cookware, dining)",False,False
+2605,meat,0.03722734542484772,522,ingredient,True,True
+3006,peppercorn,0.037023173512097184,510,ingredient,False,False
+4075,taro,0.03651274373022085,484,ingredient,False,False
+363,bean,0.035900227991969236,468,ingredient,False,False
+946,clam,0.03579814203559397,498,ingredient,True,True
+3372,resin,0.035151597645217275,484,non-food,False,False
+4573,yolk,0.035049511688842,492,ingredient,False,False
+592,broth,0.03144247456358254,449,ingredient,False,True
+2425,lentil,0.03120427399870691,414,ingredient,False,False
+3007,pepperoni,0.031136216694456733,361,prepared food/drink,False,False
+970,clip art,0.029604927348827713,449,non-food,False,False
+450,biscuit,0.029468812740327355,421,prepared food/drink,False,False
+1495,emerald,0.02919658352332664,345,non-food,False,False
+2766,napkin,0.028481981828699765,393,"food context (tableware, cookware, dining)",False,False
+3384,rib,0.028481981828699765,339,ingredient,False,False
+2304,kebab,0.028447953176574677,350,prepared food/drink,False,False
+1788,fried rice,0.02827780991594923,386,prepared food/drink,True,True
+2418,legume,0.02729097900432164,380,ingredient,False,False
+1961,grits,0.025351345833191548,291,prepared food/drink,False,False
+1839,garlic,0.02514717392044101,394,ingredient,True,True
+3933,strawberry,0.02514717392044101,344,ingredient,False,False
+3979,sugar cane,0.025079116616190833,287,ingredient,False,False
+1324,dinner party,0.024840916051315207,321,"food context (tableware, cookware, dining)",False,False
+1783,French toast,0.024568686834314492,343,prepared food/drink,False,False
+610,bug,0.024296457617313777,336,non-food,False,False
+3137,pod,0.02412631435668833,318,non-food,False,False
+229,baguette,0.023309626705686187,290,prepared food/drink,False,False
+2981,pecan,0.02320754074931092,307,ingredient,False,False
+821,chair,0.02279919692380985,239,non-food,False,False
+2469,liquid,0.022288767141933508,281,non-food,False,False
+3458,ruffle,0.021982509272807704,289,non-food,False,False
+56,almond,0.021914451968557524,288,ingredient,False,False
+1173,crape,0.021880423316432435,248,non-food,False,False
+398,bell pepper,0.021846394664307347,334,ingredient,True,True
+1470,egg tart,0.021574165447306632,258,prepared food/drink,False,False
+2424,lens flare,0.021438050838806275,275,non-food,False,False
+3192,potato salad,0.021404022186681186,311,prepared food/drink,False,False
+3555,scrambled egg,0.02123387892605574,269,ingredient,False,False
+748,carnation,0.021199850273930648,356,non-food,False,False
+2458,lime,0.020859563752679756,305,ingredient,True,True
+3198,pour,0.0207234491441794,264,non-food,False,False
+3951,string cheese,0.02058733453567904,229,ingredient,False,False
+3060,pineapple,0.020110933405927792,255,ingredient,False,False
+1931,granola,0.020110933405927792,305,prepared food/drink,False,False
+3488,salami,0.0200769047538027,290,prepared food/drink,False,False
+3514,satay,0.019872732841052166,248,prepared food/drink,False,False
+902,truffle,0.01960050362405145,290,ingredient,False,False
+1831,garden asparagus,0.019464389015551094,248,ingredient,False,False
+4055,table top,0.019464389015551094,239,"food context (tableware, cookware, dining)",False,False
+220,bacon,0.019362303059175825,252,prepared food/drink,False,False
+2589,mashed potato,0.019226188450675467,224,prepared food/drink,False,False
+4177,tofu,0.018885901929424576,268,ingredient,True,True
+3898,stir,0.018851873277299487,247,non-food,False,False
+3080,pizza,0.018443529451798415,219,prepared food/drink,False,False
+1321,dinner,0.018443529451798415,256,prepared food/drink,False,False
+1526,escargot,0.018239357539047877,263,ingredient,False,False
+3549,scoop,0.01820532888692279,226,"food context (tableware, cookware, dining)",False,False
+4058,tableware,0.017796985061421716,236,"food context (tableware, cookware, dining)",False,False
+2542,mandarin orange,0.01772892775717154,250,ingredient,False,False
+1301,table,0.01772892775717154,223,"food context (tableware, cookware, dining)",False,False
+2329,kiwi,0.01772892775717154,214,ingredient,False,False
+2662,mixture,0.01762684180079627,222,non-food,False,False
+3748,snail,0.017592813148671182,270,ingredient,False,False
+1722,leaf,0.017388641235920644,201,non-food,False,False
+4332,variety,0.01711641201891993,271,non-food,False,False
+4030,sweet potato,0.017048354714669752,259,ingredient,False,False
+2891,oyster,0.017048354714669752,210,ingredient,True,True
+394,beet,0.01698029741041957,223,ingredient,False,False
+4530,wok,0.016810154149794126,208,"food context (tableware, cookware, dining)",False,False
+1171,cranberry,0.01619763841154252,229,ingredient,False,False
+1123,cornbread,0.01616360975941743,247,prepared food/drink,False,False
+4029,sweet,0.01612958110729234,236,prepared food/drink,False,False
+892,chip,0.01606152380304216,177,non-food,False,False
+1202,crouton,0.01606152380304216,199,prepared food/drink,False,False
+1782,French fries,0.01575526593391636,217,prepared food/drink,False,False
+2853,opal,0.015483036716915644,172,non-food,False,False
+2845,okra,0.01510872154353966,227,ingredient,False,False
+3457,ruby,0.015006635587164393,194,non-food,False,False
+1214,crush,0.014870520978664035,218,non-food,False,False
+2606,meatball,0.014870520978664035,237,prepared food/drink,True,True
+4323,utensil,0.01459829176166332,188,"food context (tableware, cookware, dining)",False,False
+3301,raisin,0.014530234457413142,227,ingredient,True,True
+251,banana,0.014496205805288053,172,ingredient,False,False
+1011,coffee bean,0.014394119848912784,202,ingredient,False,False
+4282,tuna,0.014326062544662605,182,ingredient,False,False
+1866,ginger,0.01405383332766189,182,ingredient,True,True
+57,aloe vera,0.014019804675536802,178,non-food,False,False
+2543,mandarine,0.013815632762786266,184,ingredient,False,False
+667,cabbage,0.013747575458536087,149,ingredient,True,True
+962,clementine,0.013509374893660463,209,ingredient,False,False
+3558,scratch,0.013441317589410284,170,non-food,False,False
+3831,spread,0.013271174328784836,172,ingredient,False,False
+525,bottle,0.013032973763909212,173,"food context (tableware, cookware, dining)",False,False
+2759,mussel,0.012862830503283764,166,ingredient,True,True
+3446,rosemary,0.012726715894783408,114,ingredient,False,False
+3836,sprout,0.01255657263415796,161,ingredient,False,False
+1468,egg,0.012488515329907782,183,ingredient,True,True
+308,basket,0.012420458025657603,162,non-food,False,False
+501,boiled egg,0.012216286112907067,184,ingredient,True,True
+4192,toothpick,0.011910028243781264,156,non-food,False,False
+1670,flake,0.011910028243781264,155,non-food,False,False
+4168,tiramisu,0.01160377037465546,157,prepared food/drink,False,False
+2852,onion ring,0.011365569809779834,166,prepared food/drink,False,False
+2249,isopod,0.011365569809779834,149,non-food,False,False
+3548,scone,0.011161397897029298,168,prepared food/drink,False,False
+3883,steamed bread,0.01102528328852894,187,prepared food/drink,False,False
+2509,macadamia,0.010821111375778406,146,ingredient,False,False
+860,chemical compound,0.010787082723653316,143,non-food,False,False
+4515,wine glass,0.010344710246027155,148,"food context (tableware, cookware, dining)",False,False
+4194,topping,0.010242624289651886,133,ingredient,False,False
+4456,weed,0.010174566985401708,141,non-food,False,False
+4171,toast,0.01007248102902644,157,prepared food/drink,False,False
+865,cherry,0.01003845237690135,153,ingredient,False,False
+3170,poppy,0.009936366420526083,167,non-food,False,False
+3869,starfruit,0.009902337768400993,124,ingredient,False,False
+1121,corn,0.009800251812025726,114,ingredient,False,False
+3577,seafood,0.00959607989927519,141,ingredient,True,True
+1549,extrude,0.009562051247150101,124,non-food,False,False
+1327,dip,0.00952802259502501,147,ingredient,False,False
+737,caramel,0.009493993942899922,144,ingredient,False,False
+3679,side dish,0.009459965290774832,119,prepared food/drink,False,False
+1943,gravy,0.009459965290774832,137,ingredient,False,False
+1730,food coloring,0.009425936638649744,131,ingredient,False,False
+461,blade,0.009323850682274475,128,non-food,False,False
+1378,donut,0.009289822030149386,140,prepared food/drink,False,False
+3048,pie,0.009289822030149386,138,prepared food/drink,False,False
+899,chocolate chip cookie,0.009255793378024296,138,prepared food/drink,False,False
+1165,crab,0.00908565011739885,128,ingredient,True,True
+2824,oats,0.008983564161023581,96,ingredient,False,False
+3173,pork,0.008949535508898493,146,ingredient,True,True
+4305,twist,0.008745363596147956,94,non-food,False,False
+2511,macaroni,0.008677306291897778,124,ingredient,False,False
+2005,hamburger,0.008507163031272332,106,prepared food/drink,False,False
+1024,collaboration,0.008507163031272332,97,non-food,False,False
+4184,tomato soup,0.008439105727022153,118,prepared food/drink,False,False
+809,smartphone,0.008439105727022153,102,non-food,False,False
+4475,whipped cream,0.008405077074897063,85,ingredient,False,False
+872,chicken breast,0.008200905162146527,113,ingredient,False,False
+212,baby food,0.00806479055364617,89,prepared food/drink,False,False
+2120,honey,0.00799673324939599,112,ingredient,False,True
+761,carrot cake,0.007962704597270902,102,prepared food/drink,False,False
+4538,wooden spoon,0.007928675945145812,117,"food context (tableware, cookware, dining)",False,False
+3733,slice,0.007486303467519651,100,non-food,False,False
+1727,hotpot,0.007452274815394562,96,prepared food/drink,False,False
+2375,larva,0.007384217511144384,94,non-food,False,False
+1932,grape,0.007316160206894205,110,ingredient,False,False
+3519,saucer,0.0072481029026440266,91,"food context (tableware, cookware, dining)",False,False
+4176,toe,0.00707795964201858,86,non-food,False,False
+3877,steak,0.006805730425017865,100,ingredient,False,False
+601,bubble,0.006805730425017865,96,non-food,False,False
+2850,omelet,0.006771701772892776,83,prepared food/drink,True,True
+3829,dot,0.006771701772892776,96,non-food,False,False
+3958,stuff,0.006737673120767686,111,non-food,False,False
+3948,strike,0.006703644468642597,83,non-food,False,False
+976,close-up,0.006703644468642597,110,non-food,False,False
+2977,peanut butter,0.006635587164392418,93,ingredient,False,False
+3661,shovel,0.0065675298601422395,78,non-food,False,False
+3492,salsa,0.0065675298601422395,82,ingredient,False,False
+2864,orange,0.00653350120801715,78,ingredient,False,False
+3802,spatula,0.00653350120801715,98,"food context (tableware, cookware, dining)",False,False
+1216,crystal,0.006431415251641882,91,non-food,False,False
+2572,marigold,0.006261271991016436,100,non-food,False,False
+2073,herb,0.006193214686766257,71,ingredient,True,True
+2254,jackcrab,0.006159186034641168,98,ingredient,False,False
+1311,diamond,0.006125157382516079,105,non-food,False,False
+4056,tablecloth,0.006125157382516079,76,"food context (tableware, cookware, dining)",False,False
+678,cake,0.006125157382516079,91,prepared food/drink,False,False
+3102,platinum,0.0060571000782659,74,non-food,False,False
+63,amber,0.006023071426140811,85,non-food,False,False
+3431,coaster,0.005989042774015721,65,"food context (tableware, cookware, dining)",False,False
+3041,pickle,0.005955014121890632,75,ingredient,False,False
+3978,sugar bowl,0.005852928165515364,83,"food context (tableware, cookware, dining)",False,False
+2959,pasta,0.0058188995133902745,61,ingredient,False,False
+3074,pitaya,0.0058188995133902745,91,ingredient,False,False
+3073,pocket bread,0.005682784904889917,69,prepared food/drink,False,False
+2225,ink,0.005614727600639738,82,non-food,False,False
+3969,submarine sandwich,0.005444584340014292,76,prepared food/drink,False,False
+1527,espresso,0.005410555687889203,60,prepared food/drink,False,False
+1895,glue pudding,0.005376527035764114,61,prepared food/drink,False,False
+3760,snowflake,0.005308469731513935,82,non-food,False,False
+1238,cut,0.005240412427263756,68,non-food,False,False
+987,clover,0.00503624051451322,67,non-food,False,False
+1884,glass plate,0.005002211862388131,75,"food context (tableware, cookware, dining)",False,False

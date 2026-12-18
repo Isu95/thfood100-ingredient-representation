@@ -1,0 +1,7 @@
+config,n_features,accuracy,balanced_accuracy,macro_f1
+A all 261 features (baseline),261,39.08,35.08,33.02
+B edible food (ingredient + prepared),177,34.82,32.25,29.57
+C ingredient categories only,117,23.09,22.54,20.42
+D prepared food/drink only,60,14.2,13.96,11.41
+E context + non-food,84,7.24,7.31,6.3
+F exact reference-matched ingredients,32,10.9,10.5,9.14

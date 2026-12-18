@@ -1,0 +1,8 @@
+category,features_n,share_of_261_features_pct,share_of_test_detections_pct,examples
+Ingredient,117,44.8,50.2,"shrimp, crabmeat, king crab, sauce, pea"
+Prepared food or drink,60,23.0,18.7,"tempura, salad, slaw, banana bread, baozi"
+Edible food (subtotal),177,67.8,68.9,"shrimp, crabmeat, king crab, sauce, tempura"
+"Food context (tableware, cookware)",26,10.0,19.9,"plate, bowl, spoon, cup, fork"
+Non-food,58,22.2,11.2,"drop, stab, fluid, worm, person"
+Total,261,100.0,100.0,"plate, bowl, shrimp, drop, crabmeat"
+Exact match to a visible ingredient term,32,12.3,12.0,"tomato, onion, carrot, cucumber, mushroom"

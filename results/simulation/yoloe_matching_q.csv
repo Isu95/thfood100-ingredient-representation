@@ -1,0 +1,4 @@
+,balanced accuracy 35.08%,accuracy 39.08%
+Fixed q,0.192,0.214
+Moderate variation (k = 10),0.199,0.223
+Strong variation (k = 2),0.227,0.256

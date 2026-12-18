@@ -1,0 +1,101 @@
+class_id,dish_name,total_images,correct,accuracy
+0,Khao Phat Amerikan,50,50,100.0
+1,Khao Na Kai,53,52,98.11
+2,Po Pia Thot,54,52,96.3
+3,Phat See Ew,55,52,94.55
+4,Krapo Pla Nam Dang,56,52,92.86
+5,Sai Krok Isan,57,57,100.0
+6,Lap Kua,57,47,82.46
+7,Gai Phat Med Mamuang Himmapan,57,57,100.0
+8,Phat Prik Gang,58,53,91.38
+9,Phat Prik Thai Dam,58,48,82.76
+10,Pla Nueng See Ew,59,57,96.61
+11,Phat Khanaeng,59,52,88.14
+12,Khai Krata,59,58,98.31
+13,Kang Chued,59,55,93.22
+14,Kuaitiao Ruea,59,50,84.75
+15,Khai Tun,60,53,88.33
+16,Roti,60,59,98.33
+17,Mu Hong,60,55,91.67
+18,Nam Prik Num,60,58,96.67
+19,Phat Thai Ho Khai,60,55,91.67
+20,Kaeng Khiao Wan,61,58,95.08
+21,Nam Prik Ong,61,59,96.72
+22,Khao Chae,61,55,90.16
+23,Khao Kluk Kapi,62,62,100.0
+24,Pla Muek Thot,63,50,79.37
+25,Kua Kling,63,50,79.37
+26,Phat Kana,64,60,93.75
+27,Pla Nueng Manao,64,63,98.44
+28,Tom Kha,65,61,93.85
+29,Yam Woon Sen,65,62,95.38
+30,Pla Phao,66,64,96.97
+31,Pla Muek Phat Nam Dam,68,67,98.53
+32,Kiao Thot,68,65,95.59
+33,Kang Thot Kratiam,68,53,77.94
+34,Phat Pak Bung Fai Daeng,69,69,100.0
+35,Tao Hoo Thot,69,68,98.55
+36,Yam Hoi,69,64,92.75
+37,Suki Haeng,70,66,94.29
+38,Kung Thot,70,64,91.43
+39,Po Pia Sod,70,70,100.0
+40,Phat Prik Sod,70,66,94.29
+41,Kaeng Hang Le,70,68,97.14
+42,Khanom Cheeb,72,67,93.06
+43,Kuaitiao Kua Kai,73,72,98.63
+44,Pu Nim Thot Kratiam,73,68,93.15
+45,Kalampli Phat Nam Pla,73,72,98.63
+46,Khao Mok Kai,75,75,100.0
+47,Phat Kapi,78,76,97.44
+48,Sai Ua,80,73,91.25
+49,Yam Pla Duk Fu,82,79,96.34
+50,Hoi Thot,85,84,98.82
+51,Phat Kaprao,85,78,91.76
+52,Khao Suai,85,85,100.0
+53,Hoi Cho,86,85,98.84
+54,Hoi Phat Nam Prik Phao,86,85,98.84
+55,Khao Kha Mu,87,87,100.0
+56,Kaeng Kua Hoi,89,89,100.0
+57,Khao Tom,89,73,82.02
+58,Khao Mu Daeng,97,94,96.91
+59,Palo,98,95,96.94
+60,Kua Prik Kluea,98,85,86.73
+61,Rat Na,102,95,93.14
+62,Tao Jiao Lon,102,97,95.1
+63,Yentafo,104,101,97.12
+64,Pla Muek Ngueng Manao,112,109,97.32
+65,Kaeng Pa,112,108,96.43
+66,Chok,121,120,99.17
+67,Khanom Cheen Nam Ngiao,122,119,97.54
+68,Kuaichap,123,111,90.24
+69,Kaeng Som,128,117,91.41
+70,Hoi Nangrom,130,130,100.0
+71,Khanom Cheen,134,130,97.01
+72,Kaeng Lueang,149,145,97.32
+73,Kung Chae Nam Pla,155,154,99.35
+74,Kung Thot Sot Makham,161,157,97.52
+75,Mu Krop,161,156,96.89
+76,Pu Phat Phong Kari,169,167,98.82
+77,Khai Chiao,170,168,98.82
+78,Kung Ob Wunsen,172,171,99.42
+79,Phat Cha,173,165,95.38
+80,Hoi Kraeng Luak,174,174,100.0
+81,Ho Mok,197,196,99.49
+82,Pla Muek Phat Kai Kem,198,193,97.47
+83,Phat Thai,201,197,98.01
+84,Thot Man Kung,203,203,100.0
+85,Sate,206,206,100.0
+86,Khao Man Kai,215,215,100.0
+87,Kai Thot,241,236,97.93
+88,Lap,247,245,99.19
+89,Bai Liang Phat Khai,265,265,100.0
+90,Khao Soi,303,300,99.01
+91,Kao Lao,321,301,93.77
+92,Thot Man Pla,323,321,99.38
+93,Pu Nueng,335,335,100.0
+94,Mu Yang,367,366,99.73
+95,Som Tam,384,381,99.22
+96,Kung Phao,387,385,99.48
+97,Khao Phat,524,523,99.81
+98,Tom Yam,583,565,96.91
+99,Pla Thot,905,893,98.67

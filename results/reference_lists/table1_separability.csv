@@ -1,0 +1,4 @@
+representation,distinct_terms,terms_in_one_category_only,mean_list_length,min_list_length,max_list_length,median_list_length,distinct_combinations,categories_with_unique_combination,groups_sharing_identical_combination,D_percent
+V,148,67,4.86,1,9,5.0,98,96,2,98.0
+N,114,43,6.39,1,12,6.0,99,98,1,99.0
+A,239,98,11.16,2,17,11.0,100,100,0,100.0
