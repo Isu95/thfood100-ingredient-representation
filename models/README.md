@@ -2,7 +2,7 @@
 
 `yoloe_svm_model.joblib` (137 MB; called `svm_model_full.joblib` in the training run) is too large for GitHub and is hosted on Zenodo:
 
-- DOI: `10.5281/zenodo.24831302` (reserved; active once the record is published)
+- DOI: `10.5281/zenodo.24831302`
 - Direct link: https://zenodo.org/records/24831302/files/yoloe_svm_model.joblib?download=1
 
 Notebook 04 downloads it automatically into this folder if it is missing
