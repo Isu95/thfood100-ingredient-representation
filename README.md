@@ -3,7 +3,7 @@
 Code, data and results for the paper *"Are Ingredients Enough for Thai Food Classification? Reference-Level
 Ingredient Analysis and Comparison with Image-Level Representations"* (PeerJ Computer Science submission).
 
-- Archive (code, data, saved SVM): Zenodo DOI `10.5281/zenodo.24831302` 
+- Archive (code, data, saved SVM): Zenodo DOI `10.5281/zenodo.24831302`. 
 - Dataset used: THFOOD-100 (Theera-Ampornpunt & Treepong, 2024), https://github.com/NawanolT/THFOOD-100.
   The images are **not** included here; follow the dataset authors' licence.
 
